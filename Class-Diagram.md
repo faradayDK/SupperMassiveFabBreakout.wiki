@@ -1,1 +1,1 @@
-A diagram displaying all the connection and relationships between classes.
+![Class diagram](http://savepic.org/7227370.gif)A diagram displaying all the connection and relationships between classes.
