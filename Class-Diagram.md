@@ -1,0 +1,1 @@
+A diagram displaying all the connection and relationships between classes.
