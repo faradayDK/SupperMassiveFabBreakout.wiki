@@ -7,7 +7,7 @@ The application is prototype of commonknown _**Breakout game**_. Player should c
 **_Here you can descriptions of all application classes, as well, as the class diagram._**
 
 ***
-Authors:
+### Authors:
 * _Kristians Konovalovs_
 * _Jelizaveta Zovnercuka_
 * _Germans Savcisens_
