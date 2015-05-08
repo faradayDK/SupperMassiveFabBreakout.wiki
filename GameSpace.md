@@ -25,6 +25,7 @@ Except these levels, there are also few small if-statements in the void update. 
 
 ### void render
 The void render is also divided into six sections.
+
 **Section 1. Main menu.**
 In order to navigate in 2d space and start game, it is necessary to have main menu, which has been implemented as an image with two "buttons" - New game and Exit. Thus, in first section there are three images - background for main menu, _New game_ text and _Exit_ text. When the _New game_ is clicked, the text section is loaded.
 
