@@ -1,1 +1,3 @@
-Welcome to the SupperMassiveFabBreakout wiki!
+# Welcome to the SupperMassiveFabBreakout wiki!
+
+The application was made as the Mini-Project for the Object Oriented Software Engineering course on the 4th semester of [Medialogy](http://media.aau.dk/) progamme at [Aalborg University - Copenhagen](http://www.aau-cph.dk/) (Denmark). The goal of the assigmnet was to learn how to develop the application in a group. Throuoght out the project we were using the GitHub as the repository server to manage application's code from different computers, as well as, devide tasks for each group member and etc. 
