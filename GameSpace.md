@@ -1,4 +1,5 @@
 
+### void update
 This part of GameSpace is divided into 6 levels. Depending on a level, void update will run different code.  
 Zero level represents main menu. When player just starts the application, he is given by 2 options – start the game or exit. 2 if-statements are made to detect if mouse is located in certain location and it clicks. So if mouse clicks in the area where the message “start new game”  will be rendered, level becomes 1 and the code under zero level is not running anymore, it goes to the level 1. If mouse clicks in the area where message “exit the game” will be rendered, the program closes the application by the function”System.exit(0)”.
 
@@ -21,3 +22,18 @@ Level 4 is called if player loses all the lives and basically loses the game. It
  Level 5 works the same as level 4, and it runs if player have won the game. It gives the same options as level 4. The only difference is that it shows another background picture. 
 
 Except these levels, there are also few small if-statements in the void update. One of them counts destroyed bricks, and if all bricks are destroyed, the level becomes 5 (winning condition). Another if statement serves for tracking the delay of Timer class and change the pictures for the level 2. The last if-statement tracks the number of lifes, and if they are equaled to “0” , level becomes 4 (loosing condition) and all the game resets.
+
+### void render
+The void render is also divided into six sections.
+**Section 1. Main menu.**
+In order to navigate in 2d space and start game, it is necessary to have main menu, which has been implemented as an image with two "buttons" - New game and Exit. Thus, in first section there are three images - background for main menu, _New game_ text and _Exit_ text. When the _New game_ is clicked, the text section is loaded.
+
+**Section 2. Game.**
+When Game starts, player has the opportunity to see the grid of bricks, white ball, which is moving towards the _player_, as well as score in the left side of the screen and lives in the right side of te screen. Everything is displayed on the background.
+
+**Section 3. Condition if player lost a live.**
+If player has lost his life, a sequence of images is displayed, such as background image with text "You have lost your life", score and lifes. Then the timer starts. Each second it displayes another image, which differs only by the amount of seconds. It starts from 3, then 2 and finally 1. When timer has finished working, game continues.
+
+**Section 4. In-game (pause) menu**
+If player needs to stop a game for a while, he can press Esc button and in-game menu will popup. It consists of two images - background and the image with the text itself. It gives the opportunity to continue the game or to return to main menu.
+
