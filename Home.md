@@ -4,8 +4,7 @@ The application was made as the Mini-Project for the **Object Oriented Software 
 
 The application is prototype of commonknown _**Breakout game**_. Player should control the panel at the bottom of the gamespace, he/she can move it to the left or to the right by clicking on the corresponding button. His/her goal is to keep a flying ball in gamespace and to lead ball in the direction of the bricks. Each time ball hits the brick -> brick brokes (a bit); after several hits, the brick destroys. Player wins if all bricks are destroyed and looses if he/she missed ball three times (i.e. lost three lives). During the game process, player can see the buffs, if player collects them with a platform -> he/she can get more scores or one additional life. 
 
-Here you can descriptions of all application classes, as well, as the class diagram.
-
+**_Here you can descriptions of all application classes, as well, as the class diagram._**
 
 ***
 Authors:
