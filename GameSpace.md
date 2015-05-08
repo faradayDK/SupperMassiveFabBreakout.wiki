@@ -37,3 +37,5 @@ If player has lost his life, a sequence of images is displayed, such as backgrou
 **Section 4. In-game (pause) menu**
 If player needs to stop a game for a while, he can press Esc button and in-game menu will popup. It consists of two images - background and the image with the text itself. It gives the opportunity to continue the game or to return to main menu.
 
+**Section 5. If lost game condition.**
+If player lost all three lives, the game is lost. Thus, a background image is displayed as well as the image with the text, that explaines, that game is lost, shows the score and gives the opportunity to start new game of rn to main menu.
