@@ -39,3 +39,6 @@ If player needs to stop a game for a while, he can press Esc button and in-game 
 
 **Section 5. If lost game condition.**
 If player lost all three lives, the game is lost. Thus, a background image is displayed as well as the image with the text, that explaines, that game is lost, shows the score and gives the opportunity to start new game of rn to main menu.
+
+**Section 6. If won game condition.**
+If player won the game, a background image with the text image appears on the screen, explaining, that game has been won, showing score and giving the opportunity to start new game or return to main menu.
